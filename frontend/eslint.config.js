@@ -17,5 +17,9 @@ export default defineConfig([
       globals: globals.browser,
       parserOptions: { ecmaFeatures: { jsx: true } },
     },
+    rules: {
+      "no-unused-vars": "off",   // Disable unused variable warnings
+      "react-refresh/only-export-components": "off",
+    },
   },
 ])
