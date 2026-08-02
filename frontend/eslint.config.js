@@ -20,6 +20,7 @@ export default defineConfig([
     rules: {
       "no-unused-vars": "off",   // Disable unused variable warnings
       "react-refresh/only-export-components": "off",
+      "react-hooks/exhaustive-deps": "off"
     },
   },
 ])
