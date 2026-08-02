@@ -1,0 +1,24 @@
+.btn{
+    border: none;
+    outline: none;
+    border-radius: 1rem;
+    padding-inline: 1.5rem; // horizontal padding
+    padding-block: .75rem;  // vertical padding
+    cursor: pointer;
+
+    transition: all 0.3s ease-in-out;
+
+    &.primary-btn{
+        background-color: #e1034d;
+        color: white;
+    }
+    &:active{
+        transform: scale(1.1);
+    }
+    
+}
+
+// .btn.primary-btn{
+//     background-color: #e1034d;
+//     color: white;
+// }
