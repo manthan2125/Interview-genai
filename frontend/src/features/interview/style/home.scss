@@ -1,0 +1,286 @@
+.home {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.9rem 1rem;
+  background: #071827;
+  overflow: hidden;
+
+  .interview-shell {
+    width: min(1160px, 100%);
+    min-height: 90vh;
+    max-height: calc(100vh - 1.5rem);
+    display: flex;
+    flex-direction: column;
+  }
+
+  .hero-header {
+    text-align: center;
+    margin-bottom: 0.9rem;
+
+    h1 {
+      margin: 0;
+      font-size: clamp(1.9rem, 2.3vw, 3.2rem);
+      line-height: 1.1;
+      letter-spacing: -0.05em;
+      font-weight: 800;
+      color: #f3f7ff;
+    }
+
+    p {
+      margin: 0.5rem auto 0;
+      max-width: 680px;
+      color: #a9b7d0;
+      font-size: 0.92rem;
+      line-height: 1.5;
+    }
+  }
+
+  .form-grid {
+    display: grid;
+    grid-template-columns: 1.18fr 0.82fr;
+    gap: 0.9rem;
+    flex: 1;
+    min-height: 0;
+  }
+
+  .panel-card {
+    background: rgba(20, 31, 46, 0.9);
+    border: 1px solid rgba(148, 163, 184, 0.18);
+    border-radius: 0.95rem;
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.03);
+  }
+
+  .job-panel {
+    display: flex;
+    flex-direction: column;
+    min-height: 340px;
+    padding: 0.75rem 0.8rem 0.55rem;
+  }
+
+  .panel-title-row {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-bottom: 0.7rem;
+    color: #f5f7fc;
+    font-size: 0.96rem;
+    font-weight: 700;
+
+    .icon {
+      font-size: 0.95rem;
+      color: #ff9cae;
+    }
+  }
+
+  .required-badge {
+    margin-left: auto;
+    padding: 0.26rem 0.5rem;
+    border-radius: 999px;
+    background: rgba(255, 107, 138, 0.12);
+    border: 1px solid rgba(255, 107, 138, 0.25);
+    color: #ffb4c7;
+    font-size: 0.62rem;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+  }
+
+  textarea {
+    width: 100%;
+    border: 1px solid rgba(148, 163, 184, 0.12);
+    border-radius: 0.8rem;
+    background: rgba(8, 17, 28, 0.82);
+    color: #f8fafc;
+    font-family: inherit;
+    font-size: 1rem;
+    line-height: 1.5;
+    padding: 0.95rem 1rem;
+    resize: none;
+    outline: none;
+
+    &::placeholder {
+      color: rgba(165, 181, 202, 0.8);
+    }
+  }
+
+  .job-panel textarea {
+    flex: 1;
+    min-height: 260px;
+  }
+
+  .char-counter {
+    margin-top: 0.55rem;
+    color: #7b8daa;
+    font-size: 0.7rem;
+    text-align: right;
+  }
+
+  .profile-panel {
+    display: flex;
+    flex-direction: column;
+    gap: 0.9rem;
+  }
+
+  .profile-card {
+    padding: 0.8rem;
+  }
+
+  .compact-title {
+    margin-bottom: 0.7rem;
+  }
+
+  .profile-tags {
+    display: flex;
+    justify-content: flex-end;
+    gap: 0.45rem;
+    flex-wrap: wrap;
+    margin-left: auto;
+
+    span {
+      display: inline-flex;
+      align-items: center;
+      border-radius: 999px;
+      padding: 0.26rem 0.45rem;
+      background: rgba(148, 163, 184, 0.08);
+      border: 1px solid rgba(148, 163, 184, 0.12);
+      color: #d3dceb;
+      font-size: 0.6rem;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+    }
+  }
+
+  .upload-label {
+    display: block;
+    width: 100%;
+    cursor: pointer;
+  }
+
+  .upload-box {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.8rem;
+    min-height: 96px;
+    border: 1px dashed rgba(255, 110, 134, 0.7);
+    border-radius: 0.8rem;
+    background: rgba(255, 110, 134, 0.04);
+    text-align: center;
+    padding: 0.8rem;
+    cursor: pointer;
+  }
+
+  .upload-arrow {
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(255, 255, 255, 0.04);
+    color: #edf3ff;
+    font-size: 1.3rem;
+    font-weight: 700;
+  }
+
+  .upload-copy {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.2rem;
+    color: #e7edf7;
+    font-size: 0.9rem;
+    line-height: 1.4;
+
+    small {
+      color: #96a9c8;
+      font-size: 0.7rem;
+    }
+  }
+
+  .divider {
+    display: flex;
+    align-items: center;
+    gap: 0.7rem;
+    margin: 0.5rem 0;
+    color: #8ea0c1;
+    font-size: 0.7rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+
+    &::before,
+    &::after {
+      content: "";
+      display: block;
+      flex: 1;
+      height: 1px;
+      background: rgba(148, 163, 184, 0.25);
+    }
+  }
+
+  .self-description-box {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+
+    label {
+      color: #f8fafc;
+      font-weight: 700;
+      font-size: 0.96rem;
+    }
+
+    textarea {
+      min-height: 120px;
+    }
+  }
+
+  .info-banner {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    margin-top: 0.75rem;
+    padding: 0.6rem 0.7rem;
+    border-radius: 0.75rem;
+    background: rgba(59, 130, 246, 0.08);
+    border: 1px solid rgba(96, 165, 250, 0.14);
+    color: #dfeafc;
+    font-size: 0.75rem;
+    line-height: 1.4;
+
+    .dot {
+      width: 0.55rem;
+      height: 0.55rem;
+      border-radius: 50%;
+      background: #5da8ff;
+      flex-shrink: 0;
+    }
+  }
+
+  .cta-button {
+    width: 100%;
+    border: none;
+    outline: none;
+    border-radius: 0.8rem;
+    background: linear-gradient(135deg, #ff4c79 0%, #ff3d66 100%);
+    color: #fff;
+    font-weight: 800;
+    font-size: 0.96rem;
+    padding: 0.8rem 1rem;
+    cursor: pointer;
+    box-shadow: 0 18px 28px rgba(255, 61, 102, 0.25);
+
+    .spark {
+      margin-right: 0.5rem;
+    }
+  }
+
+  @media (max-width: 820px) {
+    padding: 1rem 0.8rem;
+
+    .form-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+}

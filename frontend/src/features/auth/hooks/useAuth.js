@@ -2,7 +2,7 @@
 // Hook layer ka kaam hota hai flow kio maintain krna
 //  Hook - api ko call kar rha hai saath saath state ko manage kr rha h
 
-// Flow : pages(Login.jsx or Register.jsx) -> useAuth -> auth.api -> backend
+// Flow : pages(Login.jsx or Register.jsx) -> useAuth(hooks) -> auth.api(frontend) -> backend
 
 
 import { useContext, useEffect } from "react";
@@ -51,9 +51,15 @@ export const useAuth = () => {
 
     useEffect(() => {
         const getAndSetUser = async() => {
-            const data = await getMe();
-            setUser(data.user);
-            setLoading(false);
+            try{
+                const data = await getMe();
+                setUser(data.user);
+            }catch(err){
+                console.log(err);
+                
+            }finally{
+                setLoading(false);
+            }
         }
 
         getAndSetUser();
