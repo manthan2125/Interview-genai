@@ -1,12 +1,9 @@
 require('dotenv').config();
 const app = require('./src/app.js');
 const connectToDB = require("./src/config/database.js")
-const invokeGeminiAi = require("./src/services/ai.service.js")
-
 
 
 connectToDB();
-invokeGeminiAi();
 
 
 app.listen(3000, () => {
