@@ -50,7 +50,15 @@
     padding: 1rem 0.8rem;
     display: flex;
     flex-direction: column;
+    justify-content: space-between;
     gap: 0.75rem;
+
+    .interview-side-top{
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        gap: 0.75rem;
+    }
 
     .nav-item {
       padding: 0.8rem 0.9rem;
