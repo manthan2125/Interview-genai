@@ -26,7 +26,7 @@ const Home = () => {
     )
   }
 
-  console.log(reports);
+  // console.log(reports);
 
   return (
     <main className="home">
