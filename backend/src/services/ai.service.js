@@ -122,9 +122,9 @@ const interviewReportSchema = {   // JSON Schema for the interview report
       },
     },
     title: {
-      type: String,
-      description : "The title of the job for which the interview report is generated"
-    },
+      type: "string",
+      description: "The title of the job for which the interview report is generated"
+}
   },
 
   required: [
