@@ -51,7 +51,7 @@ async function generateInterviewReportController(req, res) {
     })
 
 }
-
+  
 /**
  * @description Controller to get an interview report by interviewId.
  */
