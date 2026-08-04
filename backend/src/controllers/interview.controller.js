@@ -56,7 +56,7 @@ async function generateInterviewReportController(req, res) {
  * @description Controller to get an interview report by interviewId.
  */
 async function getInterviewReportByIdController(req, res){
-    const { interviewId } = req,params;
+    const { interviewId } = req.params;
     const interviewReport = await interviewReportModel.findOne({ _id: interviewId, user: req.user.id });
 
     if(!interviewReport){
