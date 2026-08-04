@@ -10,7 +10,6 @@ const interviewReportModel = require("../models/InterviewReport.model.js")
  * @description Controller to generate interview report based on user's self-description, resume, and job description.
  */
 async function generateInterviewReportController(req, res) {
-
     
     if (!req.file) {
         return res.status(400).json({
@@ -19,10 +18,7 @@ async function generateInterviewReportController(req, res) {
     } 
 
     const resumeContent = await (new pdfParse.PDFParse(Uint8Array.from(req.file.buffer))).getText()
-
-
-    // const pdfData = await pdfParse(req.file.buffer);
-    // const resumeContent = pdfData.text;
+    
 
     const { selfDescription, jobDescription } = req.body;
 
